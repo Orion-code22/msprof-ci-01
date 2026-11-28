@@ -20,7 +20,7 @@
 
 ### Runner与容器各有职责
 
-Runner是宿主执行资源，container.image是Job软件环境。容器共享宿主内核。
+Runner是宿主执行资源，container.image是Job软件环境。这里直接使用镜像已有的Python，不再用setup-python安装另一份；宿主缓存的解释器可能依赖容器没有的系统库。
 
 ## 操作
 
