@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff check
+        files: '^[^/]+\.py$'
+        entry: python3 -m ruff check --config ruff.toml
+        language: system
+        types: [python]
