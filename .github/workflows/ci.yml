@@ -1,4 +1,4 @@
-name: Mini CI
+name: Mini CI full course check
 on:
   pull_request:
     branches: [main]
